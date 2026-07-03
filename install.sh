@@ -39,7 +39,8 @@ TMPDIR=$(mktemp -d)
 cd "$TMPDIR"
 
 wget -q --show-progress \
-https://estaticos.redsara.es/comunes/autofirma/currentversion/AutoFirma_Linux_Debian.zip
+
+https://firmaelectronica.gob.es/content/dam/firmaelectronica/descargas-software/autofirma19/Autofirma_Linux_Debian.zip
 
 echo "📂 Descomprimiendo AutoFirma..."
 unzip AutoFirma_Linux_Debian.zip
