@@ -27,10 +27,7 @@ sudo apt install -y \
   wget \
   curl
 
-echo "🦊 Eliminando Firefox snap (si existe)..."
-if snap list firefox &>/dev/null; then
-  sudo snap remove firefox
-fi
+
 
 echo "🦊 Instalando Firefox desde APT..."
 sudo add-apt-repository -y ppa:mozillateam/ppa
