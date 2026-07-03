@@ -38,8 +38,7 @@ echo "✍️ Descargando AutoFirma..."
 TMPDIR=$(mktemp -d)
 cd "$TMPDIR"
 
-wget -q --show-progress \
-https://firmaelectronica.gob.es/content/dam/firmaelectronica/descargas-software/autofirma19/Autofirma_Linux_Debian.zip
+wget -q --show-progress https://firmaelectronica.gob.es/content/dam/firmaelectronica/descargas-software/autofirma19/Autofirma_Linux_Debian.zip
 
 echo "📂 Descomprimiendo AutoFirma..."
 unzip AutoFirma_Linux_Debian.zip
